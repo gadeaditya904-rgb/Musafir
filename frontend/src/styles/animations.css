@@ -1,0 +1,202 @@
+/* Compositor-friendly animations with strict reduced-motion compliance */
+
+@keyframes wt-fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wt-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes wt-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes wt-skeleton-pulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes wt-snow-drift {
+  0% {
+    transform: translate3d(0, -12px, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate3d(18px, 140px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes wt-float-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Mobile & Reduced-Motion Safeguards */
+@media (max-width: 768px) {
+  .wt-route-progress {
+    display: none !important;
+  }
+}
+.anim-fade-up {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim-fade-up {
+    animation: wt-fade-slide-up 0.45s var(--ease-out-expo) both;
+  }
+  .anim-stagger-1 {
+    animation-delay: 40ms;
+  }
+  .anim-stagger-2 {
+    animation-delay: 90ms;
+  }
+  .anim-stagger-3 {
+    animation-delay: 140ms;
+  }
+  .anim-stagger-4 {
+    animation-delay: 190ms;
+  }
+  .anim-scale-in {
+    animation: wt-scale-in 0.35s var(--ease-out-expo) both;
+  }
+  .anim-toast-in {
+    animation: wt-toast-in 0.32s var(--ease-out-expo) both;
+  }
+  .anim-float {
+    animation: wt-float-slow 5s ease-in-out infinite;
+  }
+}
+
+.skeleton-pulse {
+  animation: wt-skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-pulse {
+    animation-duration: 4s;
+  }
+}
+
+/* Snowfall ambient particles (only active when not paused and reduced motion off) */
+.snow-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.snow-flake {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.72);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .snow-layer:not(.snow-paused) .snow-flake {
+    animation: wt-snow-drift var(--snow-duration, 7s) linear var(--snow-delay, 0s) infinite;
+  }
+}
+
+/* Native <dialog> entry & backdrop animations */
+dialog.wt-dialog {
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  transition:
+    opacity 0.22s var(--ease-out-expo),
+    transform 0.22s var(--ease-out-expo),
+    display 0.22s,
+    overlay 0.22s;
+  transition-behavior: allow-discrete;
+}
+
+dialog.wt-dialog[open] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  dialog.wt-dialog[open] {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+
+dialog.wt-dialog::backdrop {
+  background: rgba(12, 27, 45, 0.56);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  opacity: 0;
+  transition:
+    opacity 0.22s ease-out,
+    display 0.22s,
+    overlay 0.22s;
+  transition-behavior: allow-discrete;
+}
+
+dialog.wt-dialog[open]::backdrop {
+  opacity: 1;
+}
+
+@starting-style {
+  dialog.wt-dialog[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.wt-dialog,
+  dialog.wt-dialog::backdrop {
+    transition-duration: 0.01s;
+    transform: none;
+  }
+}

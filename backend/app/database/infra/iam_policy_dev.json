@@ -1,0 +1,51 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "WinterTripUsersTableAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:BatchGetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Query"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Users_dev",
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Users_dev/index/GSI1_MembershipsByUser"
+      ]
+    },
+    {
+      "Sid": "WinterTripTripsTableAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:BatchGetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Query"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Trips_dev",
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Trips_dev/index/GSI1_TripsByUser",
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Trips_dev/index/GSI2_TripsByGroup"
+      ]
+    },
+    {
+      "Sid": "WinterTripDestinationsReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:Query"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Destinations_dev",
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Destinations_dev/index/GSI1_ByCountry",
+        "arn:aws:dynamodb:ap-south-1:*:table/WT_Destinations_dev/index/GSI2_ByRegion"
+      ]
+    }
+  ]
+}

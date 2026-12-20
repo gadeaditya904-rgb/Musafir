@@ -1,0 +1,127 @@
+:root,
+[data-theme='aurora'] {
+  /* Gen-Z Aurora Midnight Liquid Glass Palette */
+  --color-primary: #38bdf8;
+  --color-primary-light: #60a5fa;
+  --color-primary-dark: #0c1b2d;
+  --color-heading: #f8fbff;
+  --color-secondary: #65a9d8;
+  --color-secondary-dark: #7dd3fc;
+  --color-secondary-soft: rgba(56, 189, 248, 0.16);
+
+  --color-bg: #071122;
+  --color-surface: rgba(14, 30, 56, 0.56);
+  --color-surface-solid: #0f2240;
+  --color-surface-subtle: rgba(20, 44, 80, 0.52);
+  --color-silver: #cbd5e1;
+  --color-accent: #e5b45b;
+  --color-accent-dark: #fbbf24;
+  --color-accent-soft: rgba(245, 158, 11, 0.18);
+  --color-accent-text: #fde68a;
+
+  --color-text: #dbe9f8;
+  --color-text-muted: #9ab5d4;
+  --color-text-light: #7593b5;
+
+  /* Liquid Glass Tokens */
+  --glass-bg: rgba(13, 29, 56, 0.56);
+  --glass-bg-strong: rgba(15, 34, 64, 0.84);
+  --glass-bg-dark: rgba(8, 19, 38, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.17);
+  --glass-border-subtle: rgba(148, 197, 255, 0.22);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 -1px 0 rgba(56, 189, 248, 0.12);
+  --glass-blur: blur(22px) saturate(185%);
+
+  /* Semantic Status & Alert Surfaces */
+  --color-success: #4ade80;
+  --color-success-soft: rgba(34, 197, 94, 0.18);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(245, 158, 11, 0.18);
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(239, 68, 68, 0.2);
+  --color-info: #60a5fa;
+  --color-info-soft: rgba(59, 130, 246, 0.2);
+
+  /* Borders & Radii */
+  --color-border: rgba(255, 255, 255, 0.14);
+  --color-border-strong: rgba(148, 197, 255, 0.34);
+  --radius-sm: 11px;
+  --radius-md: 15px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 2px 8px rgba(3, 8, 20, 0.25);
+  --shadow-sm: 0 10px 28px rgba(3, 8, 20, 0.34);
+  --shadow-md: 0 18px 40px rgba(3, 8, 20, 0.44);
+  --shadow-lg: 0 28px 60px rgba(2, 6, 16, 0.58);
+
+  /* Layout & Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --sidebar-width: 268px;
+  --topbar-height: 68px;
+
+  /* Timing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Editorial Winter Travel Accents */
+  --color-midnight: #060e1c;
+  --color-glacier: #7dd3fc;
+  --color-icy-white: #f4f9ff;
+  --color-champagne: #e5b45b;
+  --color-stamp-ink: #e5b45b;
+  --color-stamp-approved: #4ade80;
+}
+
+[data-theme='glacier'] {
+  /* Glacier Frost Ice-Blue Glass Mode */
+  --color-primary: #142b45;
+  --color-primary-light: #1e3f63;
+  --color-primary-dark: #0c1b2d;
+  --color-heading: #0f243d;
+  --color-secondary: #65a9d8;
+  --color-secondary-dark: #1d5d8f;
+  --color-secondary-soft: rgba(101, 169, 216, 0.2);
+
+  --color-bg: #c9e0f7;
+  --color-surface: rgba(242, 248, 255, 0.66);
+  --color-surface-solid: #eef6ff;
+  --color-surface-subtle: rgba(229, 241, 255, 0.68);
+  --color-silver: #cbd5e1;
+  --color-accent: #e5b45b;
+  --color-accent-dark: #b7811f;
+  --color-accent-soft: rgba(254, 243, 199, 0.85);
+  --color-accent-text: #784e0d;
+
+  --color-text: #1c3147;
+  --color-text-muted: #46607a;
+  --color-text-light: #6a839c;
+
+  --glass-bg: rgba(240, 248, 255, 0.64);
+  --glass-bg-strong: rgba(246, 251, 255, 0.88);
+  --glass-bg-dark: rgba(14, 30, 56, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.8);
+  --glass-border-subtle: rgba(140, 185, 230, 0.5);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.92), inset 0 -1px 0 rgba(101, 169, 216, 0.14);
+  --glass-blur: blur(22px) saturate(175%);
+
+  --color-success: #15803d;
+  --color-success-soft: rgba(220, 252, 231, 0.85);
+  --color-warning: #b45309;
+  --color-warning-soft: rgba(254, 243, 199, 0.88);
+  --color-danger: #b91c1c;
+  --color-danger-soft: rgba(254, 226, 226, 0.88);
+  --color-info: #1d4ed8;
+  --color-info-soft: rgba(219, 234, 254, 0.88);
+
+  --color-border: rgba(173, 204, 235, 0.72);
+  --color-border-strong: #9bc0e4;
+
+  --shadow-xs: 0 2px 6px rgba(20, 43, 69, 0.08);
+  --shadow-sm: 0 8px 24px rgba(20, 43, 69, 0.1);
+  --shadow-md: 0 14px 36px rgba(20, 43, 69, 0.14);
+  --shadow-lg: 0 24px 52px rgba(12, 27, 45, 0.2);
+}

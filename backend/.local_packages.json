@@ -1,0 +1,497 @@
+{
+  "dev_user": [
+    {
+      "package_id": "pkg_01MA4N9MS9EVPB0JNHBTVEEV9T",
+      "created_at": "2026-12-18T13:26:07.401272+00:00",
+      "updated_at": "2026-12-18T13:26:07.401272+00:00",
+      "request_summary": {
+        "starting_city": "Mumbai",
+        "destination": "Manali",
+        "departure_date": "2026-12-20",
+        "return_date": "2026-12-28",
+        "nights": 8,
+        "days": 9,
+        "adults": 2,
+        "children": 2,
+        "total_travellers": 4,
+        "total_budget": 140000.0,
+        "currency": "INR",
+        "budget_category": "Standard",
+        "accommodation_type": "Comfortable 3-Star / 4-Star Hotel & Houseboat",
+        "transportation_type": "Private AC Innova / Tempo Traveller",
+        "food_preferences": "Breakfast & Dinner (MAP)",
+        "travel_type": "Family",
+        "preferred_activities": [
+          "Gondola / Cable Car",
+          "Shikara / Boat Ride",
+          "Guided Heritage Walk"
+        ],
+        "experiences": [
+          "Mountains",
+          "Snowfall",
+          "Lakes",
+          "Sightseeing",
+          "Cultural Experiences"
+        ],
+        "special_requirements": "",
+        "custom_payment_terms": null
+      },
+      "overview": {
+        "package_title": "Manali Winter Family Escape - 8 Nights / 9 Days",
+        "tagline": "Snow\u2011kissed peaks, serene lakes, and cultural charm for the whole family",
+        "destination": "Manali",
+        "destination_introduction": "Manali, nestled in the heart of the Himalayas, transforms into a snowy wonderland each winter. Crisp pine\u2011scented air, glistening valleys and vibrant local culture make it an ideal family retreat. From towering peaks to tranquil lakes, every moment promises adventure and relaxation.",
+        "duration_label": "8 Nights / 9 Days",
+        "nights": 8,
+        "days": 9,
+        "departure_date": "2026-12-20",
+        "return_date": "2026-12-28",
+        "starting_city": "Mumbai",
+        "adults": 2,
+        "children": 2,
+        "total_travellers": 4,
+        "travel_type": "Family",
+        "budget_category": "Standard",
+        "package_highlights": [
+          "Private AC Innova transfers throughout the stay",
+          "Comfortable 3\u2011Star hotel accommodation with family rooms",
+          "Guided heritage walk in Old Manali",
+          "Gondola ride in Solang Valley with estimated cost",
+          "Shikara boat ride on Beas Lake",
+          "Snowfall experience at Rohtang Pass (subject to weather)",
+          "Evening cultural performances showcasing Himachali folk arts"
+        ],
+        "best_experiences": [
+          "Snow\u2011covered mountain vistas",
+          "Lake Beas serene shikara ride",
+          "Cable\u2011car glide over Solang\u2019s pine forests",
+          "Authentic Himachali cultural walk"
+        ],
+        "best_time_to_visit": "December to February for guaranteed snowfall and festive atmosphere"
+      },
+      "destination_info": {
+        "about": "Manali sits on the banks of the Beas River, cradled by towering snow\u2011capped peaks. The town blends colonial charm with traditional Himachali architecture, offering a unique winter playground. Snow\u2011laden pine forests, bustling bazaars, and nearby high\u2011altitude passes create a perfect backdrop for family adventures. Winter festivals, local music, and hearty cuisine add cultural depth to the chilly landscape.",
+        "famous_attractions": [
+          {
+            "name": "Hadimba Temple",
+            "description": "A wooden shrine set amidst a cedar forest, dedicated to Goddess Hadimba.",
+            "highlight": "Intricate wooden carvings and snow\u2011kissed surroundings"
+          },
+          {
+            "name": "Solang Valley",
+            "description": "A high\u2011altitude valley famous for adventure sports and panoramic views.",
+            "highlight": "Cable\u2011car (Gondola) offering aerial views of the snow\u2011capped Himalayas"
+          },
+          {
+            "name": "Beas River & Lake Beas",
+            "description": "Serene waters ideal for shikara rides and riverside picnics.",
+            "highlight": "Peaceful boat ride with snow\u2011capped mountains reflected on the water"
+          }
+        ],
+        "popular_activities": [
+          "Gondola / Cable Car ride",
+          "Shikara boat ride on Beas Lake",
+          "Guided heritage walk in Old Manali",
+          "Snow sledding and snowman building",
+          "Cultural dance performances"
+        ],
+        "local_culture": "Manali\u2019s culture is a vibrant mix of traditional Himachali customs, folk music, and warm hospitality. Seasonal festivals feature drum circles, dance, and locally woven textiles. Visitors are welcomed with a cup of steaming butter tea and stories of mountain legends.",
+        "famous_food": [
+          "Siddu (steamed wheat dumplings)",
+          "Trout fish curry",
+          "Babru (Himachali dumplings)",
+          "Kadhi Pakora",
+          "Butter tea"
+        ],
+        "important_travel_info": [
+          "Altitude is ~2,050\u202fm; stay hydrated and ascend slowly",
+          "Roads to Rohtang may be closed due to heavy snowfall",
+          "Private vehicle transfers are recommended for comfort",
+          "Children should be bundled in layers; temperatures can drop below freezing at night"
+        ],
+        "recommended_places": [
+          "Old Manali village",
+          "Naggar Castle",
+          "Kullu Shawl Market",
+          "Vashisht Hot Springs"
+        ]
+      },
+      "itinerary": [
+        {
+          "day_number": 1,
+          "date": "2026-12-20",
+          "title": "Departure from Mumbai \u2013 Arrival in Manali",
+          "description": "Fly from Mumbai to Delhi and continue by private AC Innova to Manali. The drive is scenic but long, so plan for rest stops and early dinner upon arrival.",
+          "morning_activities": [
+            "Flight Mumbai\u202f\u2192\u202fDelhi (\u22482\u202fhrs)"
+          ],
+          "afternoon_activities": [
+            "Private AC Innova transfer Delhi\u202f\u2192\u202fManali (\u224812\u202fhrs, scenic mountain road)"
+          ],
+          "evening_activities": [
+            "Check\u2011in at hotel, unwind and have dinner"
+          ],
+          "places_to_visit": [
+            "Delhi Airport",
+            "Chandigarh (optional quick stop)"
+          ],
+          "transportation": "Flight Mumbai\u2011Delhi + Private AC Innova Delhi\u2011Manali",
+          "meals": "Breakfast on flight, Dinner at hotel (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali (e.g., Hotel Snow Valley)",
+          "additional_activity_costs": [],
+          "weather_precautions": "Carry warm layers, scarf, gloves and waterproof shoes for the night drive; keep motion\u2011sickness meds handy.",
+          "image_query": "Manali winter family itinerary"
+        },
+        {
+          "day_number": 2,
+          "date": "2026-12-21",
+          "title": "Acclimatization & Local Sightseeing",
+          "description": "Gentle day to adjust to altitude while exploring Manali\u2019s cultural highlights and enjoying a cable\u2011car ride.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Visit Hadimba Temple and Manu Temple"
+          ],
+          "afternoon_activities": [
+            "Stroll Mall\u202fRoad, shop for woollens, lunch at a local caf\u00e9"
+          ],
+          "evening_activities": [
+            "Gondola cable\u2011car ride to Solang Valley (sunset view)"
+          ],
+          "places_to_visit": [
+            "Hadimba Temple",
+            "Manu Temple",
+            "Mall\u202fRoad",
+            "Solang Valley Gondola"
+          ],
+          "transportation": "Private Innova for short local trips",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Gondola ticket \u2013 approx. INR\u202f800 per adult, INR\u202f400 per child"
+          ],
+          "weather_precautions": "Dress in layers; snow may be slippery \u2013 wear waterproof boots and carry a hat and gloves.",
+          "image_query": "Manali Hadimba Temple winter"
+        },
+        {
+          "day_number": 3,
+          "date": "2026-12-22",
+          "title": "Solang Valley Snow Adventures",
+          "description": "Full\u2011day snow\u2011fun at Solang Valley with optional activities like cable\u2011car, sledding and snow\u2011shoeing.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Drive to Solang Valley (\u224830\u202fmin)"
+          ],
+          "afternoon_activities": [
+            "Cable\u2011car ride, sledging, snow\u2011shoe trek (guided)",
+            "Lunch at Solang caf\u00e9 (MAP)"
+          ],
+          "evening_activities": [
+            "Return to Manali, relax at hotel"
+          ],
+          "places_to_visit": [
+            "Solang Valley",
+            "Cable\u2011car station",
+            "Snow\u2011shoe trail"
+          ],
+          "transportation": "Private Innova round\u2011trip to Solang Valley",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Cable\u2011car \u2013 INR\u202f800 per adult, INR\u202f400 per child",
+            "Snow\u2011shoe trek guide \u2013 INR\u202f1,200 per group"
+          ],
+          "weather_precautions": "Wear thermal innerwear, insulated jacket, gloves, woolen cap and sturdy snow boots; apply sunscreen even in winter.",
+          "image_query": "Solang Valley snow activities family"
+        },
+        {
+          "day_number": 4,
+          "date": "2026-12-23",
+          "title": "Cultural Walk & Shikara Ride",
+          "description": "Explore Old Manali\u2019s heritage on foot and enjoy a peaceful shikara ride on the Beas River lake area.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Guided heritage walk through Old Manali (temples, traditional houses)"
+          ],
+          "afternoon_activities": [
+            "Lunch at a homestay (MAP)",
+            "Shikara/boat ride on the Beas River (short scenic loop)"
+          ],
+          "evening_activities": [
+            "Free time \u2013 optional spa or fireplace lounge"
+          ],
+          "places_to_visit": [
+            "Old Manali heritage lane",
+            "Vashisht Village (hot springs)",
+            "Beas River shikara point"
+          ],
+          "transportation": "Private Innova for short hops",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Guided heritage walk \u2013 INR\u202f500 per person",
+            "Shikara ride \u2013 INR\u202f300 per person"
+          ],
+          "weather_precautions": "Evening can be very cold \u2013 keep a shawl or blanket; water activities may be chilly, so bring a dry change of clothes.",
+          "image_query": "Old Manali heritage walk winter"
+        },
+        {
+          "day_number": 5,
+          "date": "2026-12-24",
+          "title": "Naggar Castle & Roerich Art Gallery",
+          "description": "Day trip to the historic Naggar valley, visiting the castle and the famous art gallery, followed by a relaxed evening in Manali.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Drive to Naggar (\u224845\u202fmin)"
+          ],
+          "afternoon_activities": [
+            "Tour Naggar Castle and Roerich Art Gallery",
+            "Lunch at a local restaurant (MAP)"
+          ],
+          "evening_activities": [
+            "Return to Manali, enjoy dinner and optional cultural show"
+          ],
+          "places_to_visit": [
+            "Naggar Castle",
+            "Roerich Art Gallery",
+            "Naggar Village"
+          ],
+          "transportation": "Private Innova round\u2011trip to Naggar",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Entry to Roerich Gallery \u2013 INR\u202f150 per adult, INR\u202f75 per child"
+          ],
+          "weather_precautions": "Mountain wind can be brisk \u2013 carry a wind\u2011proof jacket and gloves; roads may have occasional ice patches, drive cautiously.",
+          "image_query": "Naggar Castle winter"
+        },
+        {
+          "day_number": 6,
+          "date": "2026-12-25",
+          "title": "Kullu Day Excursion & Cultural Experience",
+          "description": "Visit nearby Kullu for its famous temples and a traditional Kullu\u2011style dinner with folk performances.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Drive to Kullu (\u22481\u202fhr)"
+          ],
+          "afternoon_activities": [
+            "Explore Raghunath Temple and local market",
+            "Lunch at a family\u2011run dhaba (MAP)"
+          ],
+          "evening_activities": [
+            "Return to Manali, enjoy a Kullu folk dance dinner at hotel"
+          ],
+          "places_to_visit": [
+            "Raghunath Temple (Kullu)",
+            "Kullu market"
+          ],
+          "transportation": "Private Innova for round\u2011trip to Kullu",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Kullu folk dinner with performance \u2013 approx. INR\u202f1,500 per person"
+          ],
+          "weather_precautions": "Cold evenings \u2013 ensure warm outerwear; keep an eye on road conditions as occasional snowfall may affect travel.",
+          "image_query": "Kullu temple winter family"
+        },
+        {
+          "day_number": 7,
+          "date": "2026-12-26",
+          "title": "Snow Trek & Relaxation",
+          "description": "Guided short snow trek near Manali followed by free time for spa or indoor games at the hotel.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Guided snow trek to nearby meadow (\u22482\u202fhrs)"
+          ],
+          "afternoon_activities": [
+            "Lunch back at hotel (MAP)",
+            "Optional spa or indoor board\u2011games"
+          ],
+          "evening_activities": [
+            "Family movie night in hotel lounge"
+          ],
+          "places_to_visit": [
+            "Snow trek trail (near Solang outskirts)"
+          ],
+          "transportation": "Private Innova to trek start point",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Snow trek guide \u2013 INR\u202f1,200 per group",
+            "Spa session \u2013 INR\u202f2,000 per person (optional)"
+          ],
+          "weather_precautions": "High altitude \u2013 stay hydrated, move slowly to avoid altitude\u2011related issues; wear layered clothing and sturdy boots.",
+          "image_query": "Manali snow trek family"
+        },
+        {
+          "day_number": 8,
+          "date": "2026-12-27",
+          "title": "Leisure Day & Shopping",
+          "description": "Free day to shop for souvenirs, enjoy hotel amenities, and optionally revisit favourite spots.",
+          "morning_activities": [
+            "Breakfast at hotel",
+            "Leisure walk on Mall\u202fRoad for souvenir shopping"
+          ],
+          "afternoon_activities": [
+            "Lunch at a caf\u00e9 (MAP)",
+            "Optional revisit to Hadimba Temple or relax at hotel garden"
+          ],
+          "evening_activities": [
+            "Farewell dinner with Himachali cuisine at a recommended restaurant"
+          ],
+          "places_to_visit": [
+            "Mall\u202fRoad",
+            "Local handicraft shops",
+            "Hadimba Temple (optional)"
+          ],
+          "transportation": "Private Innova for any short trips",
+          "meals": "Breakfast & Dinner (MAP)",
+          "accommodation": "3\u2011Star Hotel in Manali",
+          "additional_activity_costs": [
+            "Farewell dinner \u2013 approx. INR\u202f2,000 per person"
+          ],
+          "weather_precautions": "Evening temperatures may drop below freezing \u2013 keep extra blankets and warm footwear for night strolls.",
+          "image_query": "Manali Mall Road winter shopping"
+        }
+      ],
+      "pricing": {
+        "currency": "INR",
+        "is_estimated": true,
+        "pricing_disclaimer": "All prices shown are AI-estimated indicative rates and are subject to supplier confirmation.",
+        "user_budget": 140000.0,
+        "total_package_cost": 140000.0,
+        "cost_per_person": 35000.0,
+        "double_sharing_price": 35000.0,
+        "triple_sharing_price": 31500.0,
+        "group_package_price": 140000.0,
+        "budget_fit_status": "Within Budget",
+        "budget_fit_note": "Estimated package cost (INR 140,000) fits within your target budget (INR 140,000).",
+        "estimates": {},
+        "cost_breakdown_rows": [
+          {
+            "item": "Transportation & Transfers",
+            "estimated_cost": 35000.0,
+            "notes": "Private AC Innova / Tempo Traveller"
+          },
+          {
+            "item": "Accommodation",
+            "estimated_cost": 56000.0,
+            "notes": "Comfortable 3-Star / 4-Star Hotel & Houseboat"
+          },
+          {
+            "item": "Meals & Dining",
+            "estimated_cost": 21000.0,
+            "notes": "Breakfast & Dinner (MAP)"
+          },
+          {
+            "item": "Sightseeing & Activities",
+            "estimated_cost": 21000.0,
+            "notes": "Indicative estimates"
+          },
+          {
+            "item": "Estimated Taxes & Service Charges",
+            "estimated_cost": 7000.0,
+            "notes": "Indicative"
+          }
+        ]
+      },
+      "payment_schedule": {
+        "is_suggested": true,
+        "disclaimer": "Suggested payment schedule \u2014 indicative only, subject to travel provider confirmation. No payments have been received.",
+        "custom_notes": "",
+        "installments": [
+          {
+            "stage": "First Installment (Booking Token)",
+            "percentage": 25.0,
+            "amount": 35000.0,
+            "due_timing": "At booking confirmation",
+            "notes": "Suggested"
+          },
+          {
+            "stage": "Second Installment",
+            "percentage": 25.0,
+            "amount": 35000.0,
+            "due_timing": "45 days prior to departure",
+            "notes": "Suggested"
+          },
+          {
+            "stage": "Third Installment",
+            "percentage": 25.0,
+            "amount": 35000.0,
+            "due_timing": "21 days prior to departure",
+            "notes": "Suggested"
+          },
+          {
+            "stage": "Final Balance",
+            "percentage": 25.0,
+            "amount": 35000.0,
+            "due_timing": "7 days prior to departure",
+            "notes": "Suggested"
+          }
+        ]
+      },
+      "inclusions": [
+        "8 Nights Accommodation (Comfortable 3-Star / 4-Star Hotel & Houseboat)",
+        "Meal Plan: Breakfast & Dinner (MAP)",
+        "Transfers & Sightseeing: Private AC Innova / Tempo Traveller"
+      ],
+      "exclusions": [
+        "Airfare / Rail tickets unless explicitly included",
+        "Personal expenses, tips, and travel insurance",
+        "Optional adventure activities & monument entry fees"
+      ],
+      "terms_and_conditions": {
+        "provider_confirmation_note": "Terms and conditions are subject to confirmation by the travel provider.",
+        "booking_conditions": [
+          "All rates and itineraries are indicative and subject to availability at booking."
+        ],
+        "availability_conditions": [],
+        "checkin_checkout_info": [],
+        "weather_related_changes": [],
+        "transportation_conditions": [],
+        "hotel_policies": [],
+        "safety_precautions": [],
+        "cancellation_policy": [
+          "Subject to travel provider confirmation."
+        ],
+        "refund_policy": [
+          "Subject to travel provider confirmation."
+        ]
+      },
+      "weather_and_travel_info": {
+        "live_forecast_available": true,
+        "live_forecast_summary": "",
+        "live_forecast_data": {
+          "forecast_date": "2026-12-20",
+          "temperature": 28.9,
+          "feels_like": 32.0,
+          "precipitation_probability": 63.0,
+          "wind_speed": 15.4,
+          "weather_condition": "LIGHT_DRIZZLE",
+          "source": "OPEN_METEO",
+          "source_ref": "open-meteo://13.16667,80.26667/2026-12-20",
+          "resolved_location": "Manali",
+          "country": ""
+        },
+        "seasonal_expectations": "",
+        "recommended_clothing": [],
+        "packing_checklist": [],
+        "travel_precautions": [],
+        "bad_weather_alternatives": []
+      },
+      "theme_and_media": {
+        "theme_name": "Manali Himalayan Frost (Snow White + Ice Blue + Dark Mountain Green)",
+        "primary_hex": "#0D3B66",
+        "secondary_hex": "#1B4332",
+        "accent_hex": "#38BDF8",
+        "surface_hex": "#F8FBFF",
+        "text_hex": "#0B132B",
+        "hero_image_url": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1400&q=85",
+        "gallery_image_urls": [
+          "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+          "https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=1200&q=80",
+          "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80"
+        ]
+      }
+    }
+  ]
+}

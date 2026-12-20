@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+*.pem
+*.csv
+
+# Dependencies & virtualenvs
+node_modules/
+frontend/node_modules/
+.venv/
+.venv313/
+backend/.venv/
+backend/.venv313/
+
+# Build & caches
+dist/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.pytest_cache/

@@ -1,0 +1,254 @@
+/* Sidebar & Topbar Styles — Frosted Winter Liquid Glass */
+
+.wt-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-width);
+  background: rgba(8, 19, 38, 0.72);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  color: #e2edf8;
+  display: flex;
+  flex-direction: column;
+  z-index: 40;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 6px 0 32px rgba(3, 8, 20, 0.32);
+  transition: transform 0.28s var(--ease-out-expo);
+}
+
+.wt-sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .wt-sidebar {
+    transform: translateX(-100%);
+  }
+  .wt-sidebar.open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg);
+  }
+  .wt-sidebar-backdrop.open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 11, 24, 0.65);
+    z-index: 35;
+    backdrop-filter: blur(4px);
+  }
+}
+
+.wt-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.wt-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.wt-brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 16px rgba(56, 189, 248, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.wt-brand-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.wt-brand-sub {
+  font-size: 0.7rem;
+  color: #93c5fd;
+  font-weight: 500;
+}
+
+.wt-nav-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.wt-nav-group-label {
+  padding: 0 12px 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7ea6d0;
+}
+
+.wt-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wt-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c8daec;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.wt-nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+.wt-nav-link.active {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.25) 0%, rgba(37, 99, 235, 0.16) 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #38bdf8, inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.wt-sidebar-footer {
+  padding: 14px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wt-user-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.wt-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e5b45b 0%, #f59e0b 100%);
+  color: #0c1b2d;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* Transparent Frosted Topbar */
+.wt-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: var(--topbar-height);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: 0 6px 24px rgba(3, 8, 20, 0.16), inset 0 -1px 0 rgba(255, 255, 255, 0.12);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .wt-topbar {
+    padding: 0 16px;
+  }
+}
+
+.wt-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.wt-mobile-menu-btn {
+  display: none;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 7px;
+  color: var(--color-heading);
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .wt-mobile-menu-btn {
+    display: inline-flex;
+  }
+}
+
+.wt-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Trip Sub-Navigation (Glass Floating Bar) */
+.wt-subnav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 6px;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-xs), var(--glass-highlight);
+}
+
+.wt-subnav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  position: relative;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.wt-subnav-link:hover {
+  background: var(--color-secondary-soft);
+  color: var(--color-heading);
+}
+
+.wt-subnav-link.active {
+  background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(14, 165, 233, 0.34);
+}
