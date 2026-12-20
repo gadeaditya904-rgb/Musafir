@@ -1,5 +1,6 @@
 ﻿import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { MusafirLogo } from '../../components/common/MusafirLogo';
 import {
   Snowflake,
   Compass,
@@ -211,21 +212,7 @@ export function LandingPage() {
         }}
       >
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <motion.div
-            whileHover={prefersReduced ? {} : { rotate: 90 }}
-            transition={{ type: 'spring', stiffness: 260, damping: 16 }}
-            className="wt-brand-mark"
-          >
-            <Snowflake size={20} />
-          </motion.div>
-          <div>
-            <div style={{ fontWeight: 800, fontSize: '1.1rem', color: 'var(--color-heading)' }}>
-              MUSAFIR
-            </div>
-            <div style={{ fontSize: '0.7rem', color: 'var(--color-text-muted)' }}>
-              {cityTheme.vibeLabel || 'AWS Winter Hackathon'}
-            </div>
-          </div>
+          <MusafirLogo size={38} subtitle={cityTheme.vibeLabel || 'AI Travel Planner'} />
         </Link>
 
         <nav style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
